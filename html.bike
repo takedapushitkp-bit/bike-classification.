@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Linh hồn của khung xe đạp</title>
+</head>
+<body>
+
+    <h1 align="center">LINH HỒN CỦA KHUNG XE ĐẠP</h1>
+    <h3 align="center">The Soul of Bicycle Frames</h3>
+    <hr>
+
+    <h2>1. Các vật liệu chế tạo khung xe</h2>
+
+    <h3>Khung nhôm (Aluminium)</h3>
+    <p>
+        Khung nhôm có trọng lượng nhẹ, độ cứng tốt và giá thành
+        hợp lý. Khung thường được tạo từ các ống hợp kim nhôm,
+        sau đó cắt, định hình và hàn lại với nhau.
+    </p>
+
+    <h3>Khung thép Chromoly</h3>
+    <p>
+        Chromoly là thép hợp kim Chrome-Molybdenum.
+        Vật liệu này có độ bền cao, khả năng đàn hồi tốt
+        và thường được sử dụng trên xe đạp Fixed Gear.
+    </p>
+
+    <h3>Khung Carbon</h3>
+    <p>
+        Khung Carbon được tạo từ các lớp sợi carbon kết hợp
+        với nhựa chuyên dụng. Vật liệu này nhẹ, cứng và
+        có thể tạo ra nhiều hình dáng khí động học.
+    </p>
+
+    <hr>
+
+    <h2>2. Một số dòng khung xe phổ biến</h2>
+
+    <h3>Road Bike</h3>
+    <img src="https://www.ciclobottegabikeshop.com/wp-content/uploads/2024/07/2024-merida-scultura-4000-frame-detail.jpg"
+         width="300" alt="Khung xe Road Bike">
+    <p>Khung xe đạp đường trường, được thiết kế để di chuyển nhanh trên đường nhựa.</p>
+
+    <h3>Fixed Gear</h3>
+    <img src="https://www.retro-gression.com/cdn/shop/files/SNM100-Elite-Pure-Black-1_1024x.jpg?v=1747940048"
+         width="300" alt="Khung xe Fixed Gear">
+    <p>Khung xe đạp một tốc độ, có thiết kế đơn giản và mang phong cách thể thao.</p>
+<h2>3. Những kiệt tác khung xe</h2>
+
+<h3>GIANT Propel</h3>
+<img src="https://images.openai.com/static-rsc-4/tnyVxxDPJmaMt69zFW6Ax8hCku2ga3y06HMtoujgaTswr5DOUTGi4GP0iJYhjv_dfRD6pTcVlqnWkhO7xiMuL8j0kVRdQsVs198sbgRN6MjZRqJc-T-YG-SqZtNAhbGYKo9PZ2XcWaLNZO9xqwWtc55bMM21Q6Sc6GMX5lLjD29XhcuXxobkxc6UibpgCJGt?purpose=fullsize" width="350">
+<h3>CINELLI Vigorelli</h3>
+<img src="https://images.openai.com/static-rsc-4/nartR5-5HHs7EpBz5UkRpvvOMLKIqswTVGYJkUa2COymnsi3a9g7_IojzU7LKInyj_YC6fh1BUyabK9McW6Kuuy9gMz3Ml6J_TJ5rIxYQOSGcriybmOtBmzeXkLL5EbLVXicl3S4ZttFPdesyJAiz6mzb4ZBdGSokpEHLRcwe9h0zBQfytmJNQFoK5higdK1?purpose=fullsize" width="350">
+
+<h3>CERVÉLO S5</h3>
+<img src="https://d1mgeijqpfaspl.cloudfront.net/uploads/bike/media/2354778/cf822624-cf7e-408a-ad65-7649ba9aa496.webp?width=770" width="350">
+
+<h3>PINARELLO Dogma F</h3>
+<img src="https://images.openai.com/static-rsc-4/azRrAT85hQJHrgP7XcsiqXbnK5kvsA_PceZ1_cjstO6l3FFtZbXD3dY7iFpX0NvX7dmJe209mrHQzn8Crk8noeAyJ-KBCl4uyO1maPjz2WQKSnrp61db4ORPktybAAK6gHPAiP0K1_CECDiazpQBUTJyRYCjnxkEMXl31USBcs8EcmW51fbk-IyvsbfrgH3f?purpose=fullsize" width="350">
+    <hr>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Các loại xe đạp thể thao</title>
+</head>
+<body>
+
+<h1>PHÂN LOẠI CÁC DÒNG XE ĐẠP</h1>
+
+<h2>Danh sách các loại xe</h2>
+<ul>
+    <li>Fixed Gear</li>
+    <li>Mountain Bike (MTB)</li>
+    <li>Road Bike</li>
+    <li>Time Trial Bike</li>
+    <li>Triathlon Bike</li>
+    <li>Gravel Bike</li>
+</ul>
+
+<h2>Bảng phân tích các loại xe đạp</h2>
+
+<table border="1">
+    <tr>
+        <th>Loại xe</th>
+        <th>Nhận diện</th>
+        <th>Cấu tạo</th>
+        <th>Mục đích sử dụng</th>
+        <th>Giá tham khảo</th>
+    </tr>
+
+    <tr>
+        <td>Fixed Gear</td>
+        <td>Thiết kế tối giản, thường có ghi đông cong hoặc thẳng.</td>
+        <td>Chỉ có một đĩa trước và một líp cố định phía sau.</td>
+        <td>Di chuyển đô thị, tập luyện và đua xe lòng chảo.</td>
+        <td>3,2 - 8 triệu đồng</td>
+    </tr>
+
+    <tr>
+        <td>MTB</td>
+        <td>Lốp rộng có gai, ghi đông thẳng, thường có giảm xóc.</td>
+        <td>Khung chắc chắn, nhiều tốc độ, phanh đĩa và phuộc giảm xóc.</td>
+        <td>Đi đường núi, đường đất và địa hình gồ ghề.</td>
+        <td>2,65 - 15,65 triệu đồng</td>
+    </tr>
+
+    <tr>
+        <td>Road Bike</td>
+        <td>Khung nhẹ, lốp hẹp và ghi đông cong.</td>
+        <td>Khung nhôm hoặc carbon, nhiều tốc độ, lốp trơn.</td>
+        <td>Đạp đường nhựa, tập luyện và thi đấu tốc độ.</td>
+        <td>3,29 - 21,6 triệu đồng</td>
+    </tr>
+
+    <tr>
+        <td>Time Trial Bike</td>
+        <td>Khung khí động học, có thanh nghỉ tay kéo dài.</td>
+        <td>Khung aero, aerobar và bánh xe vành sâu.</td>
+        <td>Thi đấu tính giờ cá nhân.</td>
+        <td>45 - 150 triệu đồng</td>
+    </tr>
+
+    <tr>
+        <td>Triathlon Bike</td>
+        <td>Kiểu dáng aero, thường có vị trí chứa nước và đồ dùng.</td>
+        <td>Khung khí động học, aerobar và hệ thống lưu trữ tích hợp.</td>
+        <td>Chặng đạp xe trong cuộc thi ba môn phối hợp.</td>
+        <td>60 - 300 triệu đồng</td>
+    </tr>
+
+    <tr>
+        <td>Gravel Bike</td>
+        <td>Ghi đông cong, lốp rộng và khung đa dụng.</td>
+        <td>Khung chắc chắn, phanh đĩa và bộ truyền động nhiều tốc độ.</td>
+        <td>Đường nhựa, đường sỏi và đường đất.</td>
+        <td>10 - 30 triệu đồng</td>
+    </tr>
+</table>
+
+</body>
+</html>
+
+    <h2>3. Tìm hiểu thêm</h2>
+
+    <ul>
+        <li>
+            <a href="https://www.rei.com/learn/expert-advice/bike-frame-materials.html">
+                Tìm hiểu về vật liệu khung xe
+            </a>
+        </li>
+        <li>
+            <a href="https://www.santafixie.com/en/">
+                Website về xe Fixed Gear
+            </a>
+        </li>
+        <li>
+            <a href="https://www.merida-bikes.com/">
+                Website xe đạp Road
+            </a>
+        </li>
+    </ul>
+
+    <hr>
+    <p align="center"><i>Khung xe không chỉ là bộ phận nâng đỡ,
+    mà còn là linh hồn tạo nên chiếc xe.</i></p>
+
+</body>
+</html>
